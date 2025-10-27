@@ -28,10 +28,8 @@
 ---
 
 ## 📬 Connect with Me
-- 💼 [LinkedIn](https://www.linkedin.com)
-- 🐦 [Twitter / X](https://twitter.com)
-- 🌐 [Portfolio](https://yourwebsite.com)
-- 📧 bagusageng26@gmail.com
+- 💼 [LinkedIn](www.linkedin.com/in/bagus-ageng-alfahri-b3054231b)
+- 📧 bagusageng073@gmail.com
 
 ---
 
